@@ -5,4 +5,4 @@ ak8963.ko
 ak8975.ko
 mpu6500_acc.ko
 mpu6500_gyro.ko
-
+gsl3673-ts.ko
