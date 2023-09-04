@@ -157,12 +157,9 @@ ohci-platform.ko
 panel-simple.ko
 rockchip.ko
 pcs-xpcs.ko
-dwmac-generic.ko
 dwmac-rockchip.ko
 stmmac-platform.ko
 stmmac.ko
 rga3.ko
 rockchip_debug.ko
 pwrseq_simple.ko
-
-rockchip_pwm_remotectl.ko
