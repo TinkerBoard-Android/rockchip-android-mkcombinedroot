@@ -42,7 +42,7 @@ fail() {
 objcopy() {
     if [ ! -f $1 ]; then
         echo "NOT FOUND!"
-        return
+        return 1
     fi
     local module_name=`basename -a $1`
     local OBJCOPY_ARGS=""
@@ -80,8 +80,16 @@ copy_from_load_file() {
     for MODULE in "${modules_ramdisk_array[@]}"
     do
         module_file=($(find $TMP_SOURCE_PATH -name $MODULE))
+
         log "Copying $module_file"
         objcopy $module_file $TMP_MODULES_PATH/
+        if [ $? -eq 0 ];then
+                echo "objcopy $module_file done."
+        else
+                echo "objcopy $MODULE failed"
+                exit 0
+        fi
+
         if [ -f vendor_boot.img ]; then
             GLOBAL_UPDATE_LIST="$GLOBAL_UPDATE_LIST --ramdisk_add $TMP_MODULES_PATH/$MODULE:lib/modules/$MODULE"
         fi
@@ -255,21 +263,42 @@ if [ -f vendor_boot.img ]; then
 else # Unused now
 echo "unpacking $CFG_SAMPLE_BOOTIMG..."
 unpack_bootimg --boot_img $CFG_SAMPLE_BOOTIMG --out $TMP_BOOT_DIR
-echo "unpack $CFG_SAMPLE_BOOTIMG done."
-
-echo "==========================================="
+if [ $? -eq 0 ];then
+        echo "unpack $CFG_SAMPLE_BOOTIMG done."
+else
+        echo "unpack $CFG_SAMPLE_BOOTIMG failed"
+        exit 0
+fi
 echo "making vendor_ramdisk..."
 mkbootfs -d ./system $OUT_VENDOR_RAMDISK_DIR | minigzip > $TMP_VENDOR_RAMDISK_FILE
-echo "make vendor_ramdisk done."
+if [ $? -eq 0 ];then
+        echo "make vendor_ramdisk done."
+else
+        echo "make vendor_ramdisk failed"
+        exit 0
+fi
 
 echo "==========================================="
 echo "making vendor_boot image..."
 mkbootimg --dtb $DTB_PATH --vendor_cmdline "console=ttyFIQ0 firmware_class.path=/vendor/etc/firmware init=/init rootwait ro loop.max_part=7 bootconfig buildvariant=userdebug" --header_version 4 --vendor_bootconfig $CFG_VENDOR_BOOTCONFIG_FILE --vendor_ramdisk $TMP_VENDOR_RAMDISK_FILE --vendor_boot $OUT_VENDOR_BOOT_FILE
-echo "make vendor_boot image done."
+if [ $? -eq 0 ];then
+        echo "make vendor_boot image done."
+else
+        echo "make vendor_boot image failed"
+        exit 0
+fi
+
 echo "==========================================="
 
 echo "making boot image..."
 mkbootimg --kernel $TMP_KERNEL_IMAGE --ramdisk $TMP_BOOT_DIR/ramdisk --os_version 12 --os_patch_level 2022-09-05 --header_version 4 --output $OUT_BOOT_FILE
+if [ $? -eq 0 ];then
+        echo "make boot image done."
+else
+        echo "make boot image failed"
+        exit 0
+fi
+
 fi
 echo "make boot image done."
 echo "==========================================="
