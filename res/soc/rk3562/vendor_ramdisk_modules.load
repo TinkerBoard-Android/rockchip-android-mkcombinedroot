@@ -140,6 +140,8 @@ video_rkcif.ko
 video_rkisp.ko
 rk_ircut.ko
 dw9714.ko
+ov13855.ko
+dw9763.ko
 gc8034.ko
 phy-rockchip-csi2-dphy.ko
 phy-rockchip-mipi-rx.ko
