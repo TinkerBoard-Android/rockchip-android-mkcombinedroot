@@ -56,8 +56,6 @@ phy-rockchip-samsung-dcphy.ko
 phy-rockchip-samsung-hdptx-hdmi.ko
 phy-rockchip-snps-pcie3.ko
 phy-rockchip-usbdp.ko
-rfkill.ko
-rfkill-rk.ko
 pwrseq_simple.ko
 pcie-dw-rockchip.ko
 dw_hdcp2.ko
@@ -125,11 +123,12 @@ rockchip_system_monitor.ko
 rockchip-cpufreq.ko
 cpufreq-dt.ko
 rockchip_dmc.ko
+phy-rockchip-csi2-dphy-hw.ko
+v4l2-async.ko
 v4l2-fwnode.ko
 videobuf2-cma-sg.ko
 video_rkcif.ko
 video_rkisp.ko
-v4l2-async.ko
 rk_ircut.ko
 dw9714.ko
 gc8034.ko
@@ -138,7 +137,8 @@ ov50c40.ko
 ov13855.ko
 phy-rockchip-csi2-dphy.ko
 phy-rockchip-mipi-rx.ko
-phy-rockchip-csi2-dphy-hw.ko
+cfg80211.ko
+
 rknpu.ko
 ohci-hcd.ko
 ohci-platform.ko
@@ -152,4 +152,6 @@ rga3.ko
 rockchip_debug.ko
 rockchip-hdmirx-class.ko
 rockchip-hdmirx.ko
+rfkill.ko
+rfkill-rk.ko
 rk_vcodec.ko
