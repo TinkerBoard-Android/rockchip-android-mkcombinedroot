@@ -117,14 +117,6 @@ process_param() {
     local value=$(get_param_value "$param")
     
     case "$name" in
-        "SOC")
-            if ! validate_soc "$value"; then
-                echo "Invalid SOC parameter: $value"
-                exit 1
-            fi
-            echo "Selected SOC: $value"
-            ENV_SOC=$value
-            ;;
         "DTS")
             echo "Selected DTS: $value"
             ENV_DTB=$value
@@ -168,21 +160,13 @@ fi
 main "$@"
 
 # Setup SOC/DTS
-CFG_VENDOR_RAMDISK_LOAD_FILE=$CFG_PATH_DEFAULT/soc/$ENV_SOC/vendor_ramdisk_modules.load
-CFG_BOARD_VRAMDISK_LOAD_FILE=$CFG_PATH_DEFAULT/board/$ENV_DTB.load
+CFG_VENDOR_RAMDISK_LOAD_FILE=$CFG_PATH_DEFAULT/vendor_ramdisk_modules.load
 
 # Check file exist or not.
 if [ -f $CFG_VENDOR_RAMDISK_LOAD_FILE ]; then
   success "Using $CFG_VENDOR_RAMDISK_LOAD_FILE"
 else
   fail "Current SoC: $ENV_SOC is not support."
-  exit 0
-fi
-
-if [ -f $CFG_BOARD_VRAMDISK_LOAD_FILE ]; then
-  success "Using $CFG_BOARD_VRAMDISK_LOAD_FILE"
-else
-  fail "Current Board: $ENV_DTB is not support."
   exit 0
 fi
 
@@ -222,11 +206,9 @@ echo -e "\033[33mUse DTS as $DTB_PATH\033[0m"
 # Copy ko
 if [ -z $COPY_ALL_KO ]; then
 copy_from_load_file $CFG_VENDOR_RAMDISK_LOAD_FILE $OUT_MODULE_DIR
-copy_from_load_file $CFG_BOARD_VRAMDISK_LOAD_FILE $OUT_MODULE_DIR
 copy_from_load_file $CFG_DEBUG_LIST_FILE $CFG_KERNEL_DRIVERS_PATH
 else
 copy_from_load_file $CFG_VENDOR_RAMDISK_LOAD_FILE $CFG_KERNEL_DRIVERS_PATH
-copy_from_load_file $CFG_BOARD_VRAMDISK_LOAD_FILE $CFG_KERNEL_DRIVERS_PATH
 fi
 
 # Depmod
@@ -239,7 +221,6 @@ echo "Generate depmod done."
 #mv $TMP_MODULES_PATH/* $OUT_MODULE_DIR/
 # Generate load files
 cp $CFG_VENDOR_RAMDISK_LOAD_FILE $TMP_MODULES_PATH/modules.load -f
-cat $CFG_BOARD_VRAMDISK_LOAD_FILE >> $TMP_MODULES_PATH/modules.load
 rm -rf $OUT_MODULE_DIR/modules.*.bin
 clean_file $OUT_MODULE_DIR/modules.symbols
 clean_file $OUT_MODULE_DIR/modules.devname
