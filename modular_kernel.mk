@@ -13,3 +13,5 @@ $(call inherit-product, $(KERNEL_GKI_DIR)/res/vendor_ramdisk_gki.mk)
 # Uses a prebuilt boot.img
 BOARD_PREBUILT_BOOTIMAGE := \
    $(KERNEL_GKI_DIR)/prebuilts/boot-$(PRODUCT_KERNEL_VERSION).img
+
+BOARD_SYSTEM_KERNEL_MODULES := $(wildcard kernel/prebuilts/$(PRODUCT_KERNEL_VERSION)/arm64/*.ko)
