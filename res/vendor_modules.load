@@ -1,3 +1,4 @@
 rfkill-rk.ko
 pcie-dw-rockchip.ko
 cfg80211.ko
+plusb.ko
