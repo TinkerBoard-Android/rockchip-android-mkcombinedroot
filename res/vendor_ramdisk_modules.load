@@ -2,7 +2,6 @@ rockchip_iommu.ko
 rockchip-cpuinfo.ko
 pinctrl-rockchip.ko
 gpio-rockchip.ko
-timer-rockchip.ko
 grf.ko
 pm_domains.ko
 clk-link.ko
@@ -53,7 +52,6 @@ pwm-rockchip.ko
 pwm_bl.ko
 iep.ko
 rkvtunnel.ko
-pl330.ko
 rockchip_system_monitor.ko
 pinctrl-rk805.ko
 pinctrl-rk806.ko
@@ -128,6 +126,7 @@ dw_wdt.ko
 rockchip_pvtm.ko
 cpufreq-dt.ko
 rockchip-cpufreq.ko
+pl330.ko
 phy-rockchip-naneng-combphy.ko
 pwrseq_simple.ko
 sdhci-of-arasan.ko
@@ -192,6 +191,7 @@ snd-soc-simple-card.ko
 snd-soc-spdif-rx.ko
 snd-soc-spdif-tx.ko
 reboot-mode.ko
+timer-rockchip.ko
 rockchip_opp_select.ko
 rockchip_ipa.ko
 cpufreq_ondemand.ko
@@ -214,3 +214,4 @@ icm4260x_gyro.ko
 mh248.ko
 otp_eeprom.ko
 gslx680-pad.ko
+tp_elan_5515.ko
