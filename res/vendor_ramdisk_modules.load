@@ -65,6 +65,8 @@ rk860x-regulator.ko
 rk808.ko
 optee-rng.ko
 rockchip-rng.ko
+pl330.ko
+rockchip_pvtm.ko
 drm_display_helper.ko
 dw_hdcp2.ko
 rockchipdrm.ko
@@ -123,10 +125,8 @@ syscon-reboot-mode.ko
 test_power.ko
 cw2015_battery.ko
 dw_wdt.ko
-rockchip_pvtm.ko
 cpufreq-dt.ko
 rockchip-cpufreq.ko
-pl330.ko
 phy-rockchip-naneng-combphy.ko
 pwrseq_simple.ko
 sdhci-of-arasan.ko
