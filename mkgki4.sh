@@ -134,12 +134,7 @@ process_param() {
 
 # Setup PATH
 setup_path() {
-if [ -z $ANDROID_BUILD_TOP ]; then
-    export PATH=$PATH:./bin
-else
-    echo -e "\033[33mDetect ANDROID_BUILD_TOP\033[0m"
-    export PATH=$(echo $PATH | sed -e "s@:$ANDROID_BUILD_TOP[^:]*@@g" -e 's/^://' -e 's/:$//'):./bin
-fi
+    export PATH=./bin:$PATH
 }
 
 main() {
