@@ -43,7 +43,6 @@ phy-rockchip-mipi-rx.ko
 phy-rockchip-naneng-edp.ko
 pcierockchiphost.ko
 phy-rockchip-pcie.ko
-phy-rockchip-samsung-dcphy.ko
 phy-rockchip-samsung-hdptx.ko
 phy-rockchip-snps-pcie3.ko
 phy-rockchip-typec.ko
@@ -58,16 +57,14 @@ pinctrl-rk805.ko
 pinctrl-rk806.ko
 fan53555.ko
 pwm-regulator.ko
-rk806-core.ko
+spidev.ko
+spi-rockchip.ko
 rk806-spi.ko
+rk806-core.ko
 rk806-regulator.ko
 rk808-regulator.ko
 rk860x-regulator.ko
 rk808.ko
-optee-rng.ko
-rockchip-rng.ko
-pl330.ko
-rockchip_pvtm.ko
 drm_display_helper.ko
 dw_hdcp2.ko
 rockchipdrm.ko
@@ -80,8 +77,6 @@ dw-hdmi-qp-i2s-audio.ko
 dw-hdmi-cec.ko
 dw-hdmi-qp-cec.ko
 sw_sync.ko
-spidev.ko
-spi-rockchip.ko
 stmmac.ko
 stmmac-platform.ko
 dwmac-rockchip.ko
@@ -104,11 +99,17 @@ i2c-rk3x.ko
 i2c-gpio.ko
 i2c-hid.ko
 i2c-mux.ko
+optee-rng.ko
+rockchip-rng.ko
+pl330.ko
+phy-rockchip-samsung-dcphy.ko
 phy-rockchip-csi2-dphy-hw.ko
 videobuf2-cma-sg.ko
 video_rkcif.ko
 video_rkisp.ko
+video_rkisp1.ko
 rk_ircut.ko
+leds-rgb13h.ko
 dw9714.ko
 ov13855.ko
 dw9763.ko
@@ -127,6 +128,7 @@ syscon-reboot-mode.ko
 test_power.ko
 cw2015_battery.ko
 dw_wdt.ko
+rockchip_pvtm.ko
 cpufreq-dt.ko
 rockchip-cpufreq.ko
 phy-rockchip-naneng-combphy.ko
@@ -217,3 +219,4 @@ mh248.ko
 otp_eeprom.ko
 gslx680-pad.ko
 tp_elan_5515.ko
+rockchip_disable_unused.ko
