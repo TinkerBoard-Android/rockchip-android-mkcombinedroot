@@ -31,6 +31,7 @@ rk817_battery.ko
 rk817_charger.ko
 rk818_battery.ko
 rk818_charger.ko
+bq25700_charger.ko
 rockchip_thermal.ko
 phy-rockchip-dp.ko
 phy-rockchip-emmc.ko
@@ -118,6 +119,7 @@ ov5695.ko
 gc2145.ko
 gc2385.ko
 ov8858.ko
+aw8601.ko
 phy-rockchip-csi2-dphy.ko
 rockchip-hdmirx-class.ko
 rockchip-hdmirx.ko
@@ -208,6 +210,7 @@ mpu6500_acc.ko
 mpu6500_gyro.ko
 gsl3673-ts.ko
 gsl3673-800x1280.ko
+tp_elan_5515.ko
 mxc6655xa.ko
 icm4260x_acc.ko
 icm4260x_gyro.ko
