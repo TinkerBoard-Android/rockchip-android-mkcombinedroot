@@ -210,7 +210,6 @@ mpu6500_acc.ko
 mpu6500_gyro.ko
 gsl3673-ts.ko
 gsl3673-800x1280.ko
-tp_elan_5515.ko
 mxc6655xa.ko
 icm4260x_acc.ko
 icm4260x_gyro.ko
