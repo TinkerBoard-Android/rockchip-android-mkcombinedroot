@@ -202,6 +202,11 @@ cpufreq_ondemand.ko
 cpufreq_userspace.ko
 rockchip.ko
 pcs_xpcs.ko
+ahci.ko
+ahci_platform.ko
+libahci.ko
+libahci_platform.ko
+libata.ko
 rk_vcodec.ko
 gt1x-ts.ko
 mma7660.ko
