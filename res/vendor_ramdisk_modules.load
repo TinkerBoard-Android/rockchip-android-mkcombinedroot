@@ -3,7 +3,6 @@ rockchip-cpuinfo.ko
 pinctrl-rockchip.ko
 gpio-rockchip.ko
 grf.ko
-pm_domains.ko
 clk-link.ko
 rockchip_sip.ko
 clk-rockchip-regmap.ko
@@ -27,6 +26,13 @@ nvmem-rockchip-otp.ko
 io-domain.ko
 rk_system_heap.ko
 rk_cma_heap.ko
+i2c-dev.ko
+i2c-rk3x.ko
+i2c-gpio.ko
+i2c-hid.ko
+i2c-mux.ko
+spidev.ko
+spi-rockchip.ko
 rk817_battery.ko
 rk817_charger.ko
 rk818_battery.ko
@@ -57,14 +63,15 @@ pinctrl-rk805.ko
 pinctrl-rk806.ko
 fan53555.ko
 pwm-regulator.ko
-spidev.ko
-spi-rockchip.ko
 rk806-spi.ko
 rk806-core.ko
 rk806-regulator.ko
 rk808-regulator.ko
 rk860x-regulator.ko
 rk808.ko
+pm_domains.ko
+rk_vendor_storage.ko
+ram_vendor_storage.ko
 drm_display_helper.ko
 dw_hdcp2.ko
 rockchipdrm.ko
@@ -94,11 +101,6 @@ adc-keys.ko
 rk805-pwrkey.ko
 rtc-hym8563.ko
 rtc-rk808.ko
-i2c-dev.ko
-i2c-rk3x.ko
-i2c-gpio.ko
-i2c-hid.ko
-i2c-mux.ko
 optee-rng.ko
 rockchip-rng.ko
 pl330.ko
@@ -145,8 +147,8 @@ ledtrig-backlight.ko
 ledtrig-default-on.ko
 rk_crypto.ko
 rockchip_bus.ko
-rockchip_dmc.ko
 rockchip-dfi.ko
+rockchip_dmc.ko
 rockchip-nocp.ko
 rockchip_saradc.ko
 optee.ko
@@ -157,10 +159,7 @@ snd-soc-rockchip-sai.ko
 snd-soc-rockchip-multicodecs.ko
 rga3.ko
 rk_headset.ko
-rknpu.ko
 rockchip_pm_config.ko
-rk_vendor_storage.ko
-ram_vendor_storage.ko
 analogix_dp.ko
 cqhci.ko
 aes-ce-ccm.ko
@@ -202,7 +201,6 @@ cpufreq_ondemand.ko
 cpufreq_userspace.ko
 rockchip.ko
 pcs_xpcs.ko
-rk_vcodec.ko
 gt1x-ts.ko
 mma7660.ko
 ak8975.ko
@@ -220,3 +218,5 @@ otp_eeprom.ko
 gslx680-pad.ko
 tp_elan_5515.ko
 rockchip_disable_unused.ko
+rknpu.ko
+rk_vcodec.ko
