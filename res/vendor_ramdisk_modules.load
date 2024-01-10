@@ -147,8 +147,6 @@ ledtrig-backlight.ko
 ledtrig-default-on.ko
 rk_crypto.ko
 rockchip_bus.ko
-rockchip-dfi.ko
-rockchip_dmc.ko
 rockchip-nocp.ko
 rockchip_saradc.ko
 optee.ko
@@ -199,6 +197,8 @@ rockchip_opp_select.ko
 rockchip_ipa.ko
 cpufreq_ondemand.ko
 cpufreq_userspace.ko
+rockchip-dfi.ko
+rockchip_dmc.ko
 rockchip.ko
 pcs_xpcs.ko
 gt1x-ts.ko
@@ -214,6 +214,7 @@ mxc6655xa.ko
 icm4260x_acc.ko
 icm4260x_gyro.ko
 mh248.ko
+sc7a20.ko
 otp_eeprom.ko
 gslx680-pad.ko
 tp_elan_5515.ko
