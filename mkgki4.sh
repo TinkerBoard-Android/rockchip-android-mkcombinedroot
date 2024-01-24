@@ -181,7 +181,6 @@ setup_path
 # Build repack command
 if [ -f vendor_boot.img ]; then
 GLOBAL_UPDATE_LIST="repack_bootimg --local --dst_bootimg new_vendor_boot.img \
---ramdisk_add $TMP_MODULES_PATH/modules.load:lib/modules/modules.load \
 --ramdisk_add $TMP_MODULES_PATH/modules.load:lib/modules/modules.load.recovery"
 fi
 
@@ -211,6 +210,14 @@ echo "Generating depmod..."
 depmod -b $CFG_TMP_DIR 0.0
 echo "Generate depmod done."
 
+DEPMOD_FILE_ARRAY=(modules.alias modules.dep modules.load modules.softdep)
+for idx in "${!DEPMOD_FILE_ARRAY[@]}"; do
+    if [[ $idx == 0 ]]; then
+        continue
+    fi
+    tmpfile=`basename ${DEPMOD_FILE_ARRAY[$idx]}`
+    GLOBAL_UPDATE_LIST="$GLOBAL_UPDATE_LIST --ramdisk_add $TMP_MODULES_PATH/$tmpfile:lib/modules/$tmpfile"
+done
 #clean_file $OUT_MODULE_DIR
 #create_dir $OUT_MODULE_DIR
 #mv $TMP_MODULES_PATH/* $OUT_MODULE_DIR/
