@@ -1,7 +1,8 @@
 rfkill-rk.ko
 cfg80211.ko
 pcie-dw-rockchip.ko
-phy-rockchip-samsung-dcphy.ko
+rknpu.ko
+rk_vcodec.ko
 phy-rockchip-csi2-dphy-hw.ko
 videobuf2-cma-sg.ko
 video_rkcif.ko
@@ -24,7 +25,6 @@ phy-rockchip-csi2-dphy.ko
 phy-rockchip-mipi-rx.ko
 rockchip-hdmirx-class.ko
 rockchip-hdmirx.ko
-rkvtunnel.ko
 rk_headset.ko
 rk_headset_irq_hook_adc.ko
 rockchip_headset_core.ko

@@ -31,6 +31,8 @@ i2c-hid.ko
 i2c-mux.ko
 rockchip-rng.ko
 pl330.ko
+pinctrl-rk805.ko
+pinctrl-rk806.ko
 spidev.ko
 spi-rockchip.ko
 rk806-spi.ko
@@ -39,8 +41,6 @@ rk806-regulator.ko
 rk808-regulator.ko
 rk860x-regulator.ko
 rk808.ko
-pinctrl-rk805.ko
-pinctrl-rk806.ko
 fan53555.ko
 pwm-regulator.ko
 pm_domains.ko
@@ -57,6 +57,7 @@ dw_mmc-rockchip.ko
 rockchip_thermal.ko
 phy-rockchip-dp.ko
 phy-rockchip-emmc.ko
+phy-rockchip-samsung-dcphy.ko
 phy-rockchip-inno-dsidphy.ko
 phy-rockchip-inno-hdmi-phy.ko
 phy-rockchip-naneng-edp.ko
@@ -85,6 +86,12 @@ dw-hdmi-i2s-audio.ko
 dw-hdmi-qp-i2s-audio.ko
 dw-hdmi-cec.ko
 dw-hdmi-qp-cec.ko
+phy-rockchip-samsung-hdptx-hdmi.ko
+drm_dma_helper.ko
+dw-hdmi.ko
+dw-hdmi-qp.ko
+dw-mipi-dsi.ko
+rkvtunnel.ko
 pcs_xpcs.ko
 stmmac.ko
 stmmac-platform.ko
@@ -138,11 +145,6 @@ industrialio-buffer-cb.ko
 industrialio-triggered-buffer.ko
 sensor_dev.ko
 tee.ko
-phy-rockchip-samsung-hdptx-hdmi.ko
-drm_dma_helper.ko
-dw-hdmi.ko
-dw-hdmi-qp.ko
-dw-mipi-dsi.ko
 sg.ko
 reboot-mode.ko
 timer-rockchip.ko
@@ -154,5 +156,3 @@ rockchip-dfi.ko
 rockchip_dmc.ko
 rockchip.ko
 rockchip_disable_unused.ko
-rknpu.ko
-rk_vcodec.ko
