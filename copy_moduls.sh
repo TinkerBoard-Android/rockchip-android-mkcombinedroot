@@ -39,12 +39,12 @@ copy_from_google_file() {
     done
 }
 remove_google_release_modules() {
-    file_path=../device/rockchip/common/rootdir/init.insmod_gki.cfg
+    file_path=../kernel/prebuilts/6.1/arm64/modules.load
     modules_path=vendor_ramdisk/lib/modules
-    result=$(grep "/system/lib/modules" "$file_path" | awk -F'/' '{print $NF}')
- 
+    #result=$(grep "/system/lib/modules" "$file_path" | awk -F'/' '{print $NF}')
     # 遍历每个提取的字符串
-    echo "$result" | while IFS= read -r line; do
+    #echo "$result" | while IFS= read -r line; do
+    while IFS= read -r line; do
 
     	# 删除目录A下对应的文件
     	file_to_delete="$modules_path/$line"
@@ -54,7 +54,7 @@ remove_google_release_modules() {
     	else
         	echo "文件不存在: $file_to_delete"
     	fi
-    done
+    done < $file_path
     rm $modules_path/bifrost_kbase.ko
 }
 
