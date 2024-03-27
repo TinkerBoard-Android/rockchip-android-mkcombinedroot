@@ -156,3 +156,4 @@ rockchip-dfi.ko
 rockchip_dmc.ko
 rockchip.ko
 rockchip_disable_unused.ko
+rtc-isl1208.ko
