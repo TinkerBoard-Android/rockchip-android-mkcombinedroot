@@ -113,7 +113,6 @@ rk817_charger.ko
 rk818_battery.ko
 rk818_charger.ko
 bq25700_charger.ko
-test_power.ko
 cw2015_battery.ko
 rtc-hym8563.ko
 rtc-rk808.ko
