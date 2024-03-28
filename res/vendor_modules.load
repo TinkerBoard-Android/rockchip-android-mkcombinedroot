@@ -66,3 +66,5 @@ gslx680-pad.ko
 tp_elan_5515.ko
 zram.ko
 mac80211.ko
+hwmon.ko
+pwm-fan.ko
