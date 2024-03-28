@@ -157,3 +157,4 @@ rockchip.ko
 rockchip_disable_unused.ko
 rtc-isl1208.ko
 at24.ko
+clk-tb3n-renesas-pcie.ko
