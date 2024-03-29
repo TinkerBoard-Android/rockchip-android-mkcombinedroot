@@ -106,14 +106,6 @@ cdc-wdm.ko
 trancevibrator.ko
 fusb302.ko
 tcpci_husb311.ko
-adc-keys.ko
-rk805-pwrkey.ko
-rk817_battery.ko
-rk817_charger.ko
-rk818_battery.ko
-rk818_charger.ko
-bq25700_charger.ko
-cw2015_battery.ko
 rtc-hym8563.ko
 rtc-rk808.ko
 optee-rng.ko
