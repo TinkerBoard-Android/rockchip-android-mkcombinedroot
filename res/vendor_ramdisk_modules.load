@@ -47,6 +47,9 @@ fan53555.ko
 pwm-regulator.ko
 pm_domains.ko
 ufs-rockchip.ko
+rockchip_debug.ko
+fiq_debugger.ko
+rk_fiq_debugger.ko
 pwrseq_simple.ko
 sdhci-of-arasan.ko
 sdhci-of-dwcmshc.ko
@@ -153,7 +156,4 @@ rockchip-dfi.ko
 rockchip_dmc.ko
 rockchip.ko
 rk628_misc.ko
-rockchip_debug.ko
-fiq_debugger.ko
-rk_fiq_debugger.ko
 bifrost_kbase.ko
