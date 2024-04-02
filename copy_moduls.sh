@@ -37,7 +37,7 @@ copy_from_load_file() {
         echo "Copying $module_file"
         objcopy $module_file $TMP_MODULES_PATH/
     done
-    if [ ! -f $TMP_MODULES_PATH/midgard_kbase.ko ]; then
+    if [ -f $TMP_MODULES_PATH/midgard_kbase.ko ]; then
 	    mv $TMP_MODULES_PATH/midgard_kbase.ko $TMP_MODULES_PATH/bifrost_kbase.ko
     fi
 
