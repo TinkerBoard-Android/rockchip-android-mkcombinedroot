@@ -57,6 +57,10 @@ mmc_hsq.ko
 dw_mmc.ko
 dw_mmc-pltfm.ko
 dw_mmc-rockchip.ko
+tee.ko
+rockchip_saradc.ko
+optee.ko
+optee-rng.ko
 rockchip_thermal.ko
 phy-rockchip-dp.ko
 phy-rockchip-emmc.ko
@@ -157,3 +161,4 @@ rockchip_dmc.ko
 rockchip.ko
 rk628_misc.ko
 bifrost_kbase.ko
+
