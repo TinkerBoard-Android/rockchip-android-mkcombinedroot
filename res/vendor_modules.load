@@ -68,3 +68,4 @@ zram.ko
 mac80211.ko
 hwmon.ko
 pwm-fan.ko
+it5201.ko
