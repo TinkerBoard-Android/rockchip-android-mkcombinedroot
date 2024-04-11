@@ -69,3 +69,9 @@ mac80211.ko
 hwmon.ko
 pwm-fan.ko
 it5201.ko
+usbnet.ko
+lte_rm310.ko
+usbserial.ko
+usb_wwan.ko
+option.ko
+qmi_wwan.ko
