@@ -150,3 +150,5 @@ rockchip_disable_unused.ko
 rtc-isl1208.ko
 at24.ko
 clk-tb3n-renesas-pcie.ko
+rk_headset.ko
+snd-soc-rk817.ko
