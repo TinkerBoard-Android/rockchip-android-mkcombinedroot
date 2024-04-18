@@ -30,12 +30,11 @@ copy_from_load_file() {
     	find $TMP_MODULES_PATH -name *.ko | xargs rm
     fi
 
-    modules_ramdisk_array=($(find $TMP_SOURCE_PATH -name *.ko | xargs -d'/' | awk '{print $NF}'))
+    modules_ramdisk_array=($(find $TMP_SOURCE_PATH -name *.ko))
     for MODULE in "${modules_ramdisk_array[@]}"
     do
-        module_file=($(find $TMP_SOURCE_PATH -name $MODULE))
-        echo "Copying $module_file"
-        objcopy $module_file $TMP_MODULES_PATH/
+        echo "Copying $MODULE"
+        objcopy $MODULE $TMP_MODULES_PATH/
     done
     if [ -f $TMP_MODULES_PATH/midgard_kbase.ko ]; then
 	    mv $TMP_MODULES_PATH/midgard_kbase.ko $TMP_MODULES_PATH/bifrost_kbase.ko
