@@ -75,3 +75,4 @@ usbserial.ko
 usb_wwan.ko
 option.ko
 qmi_wwan.ko
+pl2303.ko
