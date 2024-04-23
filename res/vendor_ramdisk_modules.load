@@ -86,6 +86,7 @@ rockchip_csu.ko
 drm_display_helper.ko
 dw_hdcp2.ko
 rockchipdrm.ko
+rockchip_panel_notifier.ko
 panel-simple.ko
 display-connector.ko
 dw-hdmi-hdcp.ko
