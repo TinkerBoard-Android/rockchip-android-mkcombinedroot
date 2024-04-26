@@ -152,3 +152,4 @@ at24.ko
 clk-tb3n-renesas-pcie.ko
 rk_headset.ko
 snd-soc-rk817.ko
+lt9211_drv.ko
