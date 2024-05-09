@@ -187,6 +187,9 @@ ov8865.ko
 sc4336.ko
 s5k3l8xx.ko
 ov16880.ko
+rk628-csi.ko
+rk628-bt1120.ko
+video-rk628.ko
 phy-rockchip-csi2-dphy.ko
 phy-rockchip-mipi-rx.ko
 rockchip-hdmirx-class.ko
