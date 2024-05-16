@@ -36,3 +36,4 @@ tp_elan_5515.ko
 chipone-ts.ko
 zram.ko
 rockchip_disable_unused.ko
+usb_f_rndis.ko
