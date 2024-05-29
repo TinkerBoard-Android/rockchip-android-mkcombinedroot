@@ -1,6 +1,7 @@
 rga3.ko
 rfkill-rk.ko
 cfg80211.ko
+pwrseq_simple.ko
 pcie-dw-rockchip.ko
 rknpu.ko
 rk_vcodec.ko
