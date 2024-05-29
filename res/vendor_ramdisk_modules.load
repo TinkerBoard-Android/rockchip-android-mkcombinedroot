@@ -50,7 +50,6 @@ ufs-rockchip.ko
 rockchip_debug.ko
 fiq_debugger.ko
 rk_fiq_debugger.ko
-pwrseq_simple.ko
 sdhci-of-arasan.ko
 sdhci-of-dwcmshc.ko
 mmc_hsq.ko
