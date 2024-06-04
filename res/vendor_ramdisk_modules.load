@@ -50,6 +50,7 @@ ufs-rockchip.ko
 rockchip_debug.ko
 fiq_debugger.ko
 rk_fiq_debugger.ko
+cqhci.ko
 sdhci-of-arasan.ko
 sdhci-of-dwcmshc.ko
 mmc_hsq.ko
@@ -141,7 +142,6 @@ rockchip_bus.ko
 rockchip-nocp.ko
 rockchip_pm_config.ko
 analogix_dp.ko
-cqhci.ko
 aes-ce-ccm.ko
 ofb.ko
 sha1-ce.ko
