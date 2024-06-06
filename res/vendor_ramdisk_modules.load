@@ -85,6 +85,7 @@ ram_vendor_storage.ko
 rockchip_csu.ko
 drm_display_helper.ko
 dw_hdcp2.ko
+rockchip_aux_client.ko
 rockchipdrm.ko
 rockchip_panel_notifier.ko
 panel-simple.ko
