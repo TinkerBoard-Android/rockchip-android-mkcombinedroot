@@ -126,6 +126,7 @@ cw221x_battery.ko
 sgm41542_charger.ko
 fusb302.ko
 tcpci_husb311.ko
+usb_f_rndis.ko
 rtc-hym8563.ko
 rtc-rk808.ko
 syscon-reboot-mode.ko

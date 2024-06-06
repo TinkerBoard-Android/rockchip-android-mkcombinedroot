@@ -37,4 +37,3 @@ gslx680-pad.ko
 tp_elan_5515.ko
 chipone-ts.ko
 zram.ko
-usb_f_rndis.ko
