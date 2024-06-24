@@ -173,6 +173,8 @@ rk_ircut.ko
 leds-rgb13h.ko
 dw9714.ko
 ov13855.ko
+ov13850.ko
+vm149c.ko
 dw9763.ko
 gc8034.ko
 imx415.ko
