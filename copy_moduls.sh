@@ -3,6 +3,10 @@ readonly OBJCOPY_BIN=llvm-objcopy
 readonly USE_STRIP=1
 # $1 origin path
 # $2 target path
+
+TMP_SOURCE_PATH=../kernel-6.1
+TMP_MODULES_PATH=vendor_ramdisk/lib/modules
+
 objcopy() {
     if [ ! -f $1 ]; then
         echo "NOT FOUND!"
@@ -19,25 +23,25 @@ objcopy() {
 copy_from_load_file() {
     TMP_SOURCE_PATH=../kernel-6.1
     TMP_MODULES_PATH=vendor_ramdisk/lib/modules
-    modules_ramdisk_array=($(find $TMP_SOURCE_PATH -name *.ko | xargs -d'/' | awk '{print $NF}'))
+
+    if [ ! -d "$TMP_MODULES_PATH" ]; then
+    	mkdir -p "$TMP_MODULES_PATH"
+    else
+    	find $TMP_MODULES_PATH -name *.ko | xargs rm
+    fi
+
+    modules_ramdisk_array=($(find $TMP_SOURCE_PATH -name *.ko))
     for MODULE in "${modules_ramdisk_array[@]}"
     do
-        module_file=($(find $TMP_SOURCE_PATH -name $MODULE))
-        echo "Copying $module_file"
-        objcopy $module_file $TMP_MODULES_PATH/
+        echo "Copying $MODULE"
+        objcopy $MODULE $TMP_MODULES_PATH/
     done
+    if [ -f $TMP_MODULES_PATH/midgard_kbase.ko ]; then
+	    mv $TMP_MODULES_PATH/midgard_kbase.ko $TMP_MODULES_PATH/bifrost_kbase.ko
+    fi
+
 }
-copy_from_google_file() {
-    TMP_SOURCE_PATH=~/a5_google_kenrel/out-6.1
-    TMP_MODULES_PATH=vendor_ramdisk/lib/modules
-    modules_ramdisk_array=($(find $TMP_SOURCE_PATH -name *.ko | xargs -d'/' | awk '{print $NF}'))
-    for MODULE in "${modules_ramdisk_array[@]}"
-    do
-        module_file=($(find $TMP_SOURCE_PATH -name $MODULE))
-        echo "Copying $module_file"
-        objcopy $module_file $TMP_MODULES_PATH/
-    done
-}
+
 remove_google_release_modules() {
     file_path=../kernel/prebuilts/6.1/arm64/modules.load
     modules_path=vendor_ramdisk/lib/modules
@@ -55,10 +59,7 @@ remove_google_release_modules() {
         	echo "文件不存在: $file_to_delete"
     	fi
     done < $file_path
-    rm $modules_path/bifrost_kbase.ko
 }
 
-find -name *.ko | xargs rm 
 copy_from_load_file
 remove_google_release_modules
-#copy_from_google_file

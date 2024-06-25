@@ -14,11 +14,12 @@
 
 new_vendor_boot.img
 modules_scan_result.load
-/ramdisk/lib/modules/
-/out/
-/.temp/
-/system/
-/vendor/lib/modules/
+ramdisk/lib/modules/
+out/
+.temp/
+system/
+vendor/lib/modules/
+vendor_ramdisk/lib/
 
 vendor/etc/init.insmod.cfg
 vendor_ramdisk/lib/modules/modules.alias
