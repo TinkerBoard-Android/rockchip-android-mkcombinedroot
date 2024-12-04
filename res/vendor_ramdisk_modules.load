@@ -106,6 +106,7 @@ pcs_xpcs.ko
 stmmac.ko
 stmmac-platform.ko
 dwmac-rockchip.ko
+r8168.ko
 phy-rockchip-inno-usb2.ko
 phy-rockchip-inno-usb3.ko
 dwc2.ko
