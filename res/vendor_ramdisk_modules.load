@@ -72,6 +72,7 @@ pcierockchiphost.ko
 phy-rockchip-naneng-combphy.ko
 phy-rockchip-pcie.ko
 phy-rockchip-samsung-hdptx.ko
+phy-rockchip-samsung-hdptx-hdmi.ko
 phy-rockchip-snps-pcie3.ko
 phy-rockchip-typec.ko
 phy-rockchip-usb.ko
@@ -96,7 +97,6 @@ dw-hdmi-i2s-audio.ko
 dw-hdmi-qp-i2s-audio.ko
 dw-hdmi-cec.ko
 dw-hdmi-qp-cec.ko
-phy-rockchip-samsung-hdptx-hdmi.ko
 drm_dma_helper.ko
 dw-hdmi.ko
 dw-hdmi-qp.ko
