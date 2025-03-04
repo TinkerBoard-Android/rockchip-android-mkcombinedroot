@@ -198,6 +198,11 @@ phy-rockchip-csi2-dphy.ko
 phy-rockchip-mipi-rx.ko
 rockchip-hdmirx-class.ko
 rockchip-hdmirx.ko
+libahci.ko
+libahci_platform.ko
+ahci.ko
+libata.ko
+ahci_dwc.ko
 sensor_dev.ko
 mma7660.ko
 ak8975.ko
