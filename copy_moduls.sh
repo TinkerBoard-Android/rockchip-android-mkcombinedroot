@@ -39,6 +39,9 @@ copy_from_load_file() {
     if [ -f $TMP_MODULES_PATH/midgard_kbase.ko ]; then
 	    mv $TMP_MODULES_PATH/midgard_kbase.ko $TMP_MODULES_PATH/bifrost_kbase.ko
     fi
+    if [ -f $TMP_MODULES_PATH/valhall_kbase.ko ]; then
+	    mv $TMP_MODULES_PATH/valhall_kbase.ko $TMP_MODULES_PATH/bifrost_kbase.ko
+    fi
 
 }
 
