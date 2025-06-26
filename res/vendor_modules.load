@@ -3,6 +3,7 @@ cfg80211.ko
 pwrseq_simple.ko
 pcie-dw-rockchip.ko
 gt1x-ts.ko
+hynitron_touch.ko
 gsl3673-ts.ko
 gsl3673-800x1280.ko
 otp_eeprom.ko
