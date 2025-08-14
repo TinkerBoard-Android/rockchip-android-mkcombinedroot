@@ -238,6 +238,7 @@ snd-soc-simple-card.ko
 snd-soc-spdif-rx.ko
 snd-soc-spdif-tx.ko
 snd-soc-bt-sco.ko
+snd-soc-es7202.ko
 snd-soc-es8323.ko
 snd-soc-rl6231.ko
 snd-soc-rt5651.ko
