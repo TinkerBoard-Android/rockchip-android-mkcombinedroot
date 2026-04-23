@@ -72,6 +72,7 @@ pcierockchiphost.ko
 phy-rockchip-naneng-combphy.ko
 phy-rockchip-pcie.ko
 phy-rockchip-samsung-hdptx.ko
+phy-rockchip-samsung-hdptx-hdmi.ko
 phy-rockchip-snps-pcie3.ko
 phy-rockchip-typec.ko
 phy-rockchip-usb.ko
@@ -96,7 +97,6 @@ dw-hdmi-i2s-audio.ko
 dw-hdmi-qp-i2s-audio.ko
 dw-hdmi-cec.ko
 dw-hdmi-qp-cec.ko
-phy-rockchip-samsung-hdptx-hdmi.ko
 drm_dma_helper.ko
 dw-hdmi.ko
 dw-hdmi-qp.ko
@@ -106,6 +106,7 @@ pcs_xpcs.ko
 stmmac.ko
 stmmac-platform.ko
 dwmac-rockchip.ko
+r8168.ko
 phy-rockchip-inno-usb2.ko
 phy-rockchip-inno-usb3.ko
 dwc2.ko
@@ -192,6 +193,7 @@ gc2385.ko
 ov8858.ko
 aw8601.ko
 ces6301.ko
+gc0312.ko
 gc05a2.ko
 ov8865.ko
 sc4336.ko
@@ -204,6 +206,11 @@ phy-rockchip-csi2-dphy.ko
 phy-rockchip-mipi-rx.ko
 rockchip-hdmirx-class.ko
 rockchip-hdmirx.ko
+libahci.ko
+libahci_platform.ko
+ahci.ko
+libata.ko
+ahci_dwc.ko
 sensor_dev.ko
 mma7660.ko
 ak8975.ko
@@ -239,7 +246,10 @@ snd-soc-simple-card.ko
 snd-soc-spdif-rx.ko
 snd-soc-spdif-tx.ko
 snd-soc-bt-sco.ko
+snd-soc-es7202.ko
 snd-soc-es8323.ko
+snd-soc-rl6231.ko
+snd-soc-rt5651.ko
 snd-soc-rockchip-trcm.ko
 snd-soc-rockchip-i2s-tdm.ko
 snd-soc-rockchip-sai.ko
